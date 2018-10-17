@@ -79,6 +79,48 @@ Relevant  products that we observed in local markets ,college surrounding and lo
             sensors are devices which can be used in the robot technology ,which can able to sense the users orders or commands, so as this is able to sense we can use this technology in our robot feeding technology for sensing the user command.[5]
 ![](https://user-images.githubusercontent.com/42843900/47099161-57fab700-d252-11e8-8e59-377cefc78207.png)
 ![](https://user-images.githubusercontent.com/42843900/47099326-af992280-d252-11e8-8ae5-d674dec7588a.png)
+![](https://user-images.githubusercontent.com/42843900/47099491-09015180-d253-11e8-9ecb-7a8a42ae3dfe.png)
+Some of the references
+1(a).H.F.M. Van der Loos. VA/Stanford rehabilitation robotics research and development program: Lessons learned in the application of robotics technology to the field of rehabilitation. IEEE Transactions on Rehabilitation Engineering, 3(1): 46-55, 1995.GoogleScholar
+
+2(a).G.E. Birch, M. Fengler, R.G. Gosine, K. Schroeder, M. Schroeder and D.L. Johnson. An assessment methodology and its application to a robotic vocational assistive device. Technology and Disability, 5(2):151-166, 1996.Google Scholar
+
+
+
+
+3(a) .S.J. Sheredos, B. Taylor, C.B. Cobb and E.E. Dann. Preliminary evaluation of the helping hand electro-mechanical arm. Technology and Disability, 5(2):229-232, 1996.Google Scholar
+
+
+4(a) .G. Verburg, H. Kwee, A. Wisaksana, A. Cheetham and J. van Woerden. Manus: The evolution of an assistive technology. Technology and Disability, 5(2):217-228, 1996.Google Scholar
+
+5(a) .M. Topping. Handy I, a robotic aid to independence for severely disabled people. Technology and Disability, 5:233-234, 1996.Google Scholar
+                                               
+
+6(a) .C. Upton. The RAID workstation. Rehabilitation Robotics Newsletter, A.I. duPont Institute, 6(1),1994.Google Scholar
+
+7(a) .H. Hoyer. The OMNI wheelchair. Service Robot: An International Journal, 1(1):26-29,MCB University Press Limited, Bradford, England, 1995.Google Scholar
+8(a) .M. West and H. Asada. A method for designing ball wheels for omnidirectional vehicles. 1995 ASME Design Engineering Technical Conferences, DAC-29, pp. 1931-1938, Seattle, WA 1995.Google Scholar
+
+9(a) .F.G. Pin and S.M. Killough. A new family of omni-directional and holonomic wheeled platforms for mobile robots. IEEE Transactions on Robotics and Automation, 10(4):480-489, 1994.Google Scholar
+
+
+ 
+Website referred
+
+1.	https://meetobi.com
+2.	www-recode-net.cdn.ampproject.org
+3.	https://www.liftware.com
+4.	https://biosmedical.com
+5.	https://masahable.com
+6.	https://acc-rerc.psu.edu
+7.	https://newatlas.com
+8.	https://www.engadget.com
+9.	https://www.un.org
+                        10.https://www.assistive- innovations.com  
+      
+
+
+
 
 
 
