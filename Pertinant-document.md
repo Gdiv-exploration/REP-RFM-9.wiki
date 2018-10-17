@@ -52,7 +52,7 @@ why their use is not as widespread as one would expect. The control switches may
 -   Automated machine is the solution for our need statement which can help physically disabled people (divyangs)  for eating food, without assistance of another person. 
 In this robotic system ,the robotic arm uses an attached spoon to scoop food from set of four bowls connected to its base and then deliver the food to users (divyangs) mouth with ease.[2]
 
-
+![](https://user-images.githubusercontent.com/42843900/47097745-a8bce080-d24f-11e8-96a9-a8f695e5f410.png)
 
 2.Electrically controlled feeding robots:
 
@@ -61,8 +61,6 @@ We can set this robot it two modes:
     1.Semi- automatic mode:-  in this mode the user has a choice of several ways to control the  feeding robot most commonly switches are used. They are on and off button that helps user for smooth functioning of the robotic arm .This is easy to use.[10]
    
     2.Automatic mode:- whenever the robot is set up  in automatic mode then there is no need of humans hand to work on it .These are having iconic design ,minimalist setup and operation .These are effective in food repositioning and multi-directional food capture .These are very easy to handle.[1]
-
-
 
 In the above fig1.6(b) we can find that the robotic feeding arm  is a simple to use and this device that operates using two button system .This device finds to be cheap and not be complex compared to other devices. The mechanism behind this is, when the power supply is turned on ,the user only needs to turn on the switch for the arm to sense and feed it .This uses  a plastic spoon which is easily available and the alignment is also simple.[6]
 
