@@ -73,5 +73,13 @@ Relevant  products that we observed in local markets ,college surrounding and lo
 1.Robotic arm
                this is robot arm which we found in  market which is more useful and relevant             
      to our project and it’s the main part of our project.[1(a)]
+![](https://user-images.githubusercontent.com/42843900/47098103-47e1d800-d250-11e8-9719-9a97cd77ff42.png)
+
+2.Sensors
+            sensors are devices which can be used in the robot technology ,which can able to sense the users orders or commands, so as this is able to sense we can use this technology in our robot feeding technology for sensing the user command.[5]
+.
+
+
+
 
 
