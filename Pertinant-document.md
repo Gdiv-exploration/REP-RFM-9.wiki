@@ -77,7 +77,7 @@ Relevant  products that we observed in local markets ,college surrounding and lo
 
 2.Sensors
             sensors are devices which can be used in the robot technology ,which can able to sense the users orders or commands, so as this is able to sense we can use this technology in our robot feeding technology for sensing the user command.[5]
-.
+![](https://user-images.githubusercontent.com/42843900/47099161-57fab700-d252-11e8-8e59-377cefc78207.png)
 
 
 
