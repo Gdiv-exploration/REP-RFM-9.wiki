@@ -61,6 +61,7 @@ We can set this robot it two modes:
     1.Semi- automatic mode:-  in this mode the user has a choice of several ways to control the  feeding robot most commonly switches are used. They are on and off button that helps user for smooth functioning of the robotic arm .This is easy to use.[10]
    
     2.Automatic mode:- whenever the robot is set up  in automatic mode then there is no need of humans hand to work on it .These are having iconic design ,minimalist setup and operation .These are effective in food repositioning and multi-directional food capture .These are very easy to handle.[1]
+![](https://user-images.githubusercontent.com/42843900/47097910-f5082080-d24f-11e8-9537-8d79b9230046.png)
 
 In the above fig1.6(b) we can find that the robotic feeding arm  is a simple to use and this device that operates using two button system .This device finds to be cheap and not be complex compared to other devices. The mechanism behind this is, when the power supply is turned on ,the user only needs to turn on the switch for the arm to sense and feed it .This uses  a plastic spoon which is easily available and the alignment is also simple.[6]
 
