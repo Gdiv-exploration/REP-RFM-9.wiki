@@ -12,4 +12,4 @@ Existing solutions for the problem
           At present there are many existing solutions .These solution can make the life of the disabled easier. Lift ware steady , Semi-automated robotic arm , Automatic robotic arm ,   I -CRAFT  (Eye-controlled robotic arm )
 
 •	Lift ware steady :   This is an electronic stabilizing handle and selection of attachments  that include spoon ,spork and fork. It works on sensors , motors and on board computer work to actively detect and it consist of   rechargeable battery.[3]
-
+![](https://user-images.githubusercontent.com/42843900/47097165-75c61d00-d24e-11e8-8860-d4413e4c3c40.png)
