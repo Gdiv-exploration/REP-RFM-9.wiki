@@ -13,3 +13,4 @@ Existing solutions for the problem
 
 •	Lift ware steady :   This is an electronic stabilizing handle and selection of attachments  that include spoon ,spork and fork. It works on sensors , motors and on board computer work to actively detect and it consist of   rechargeable battery.[3]
 ![](https://user-images.githubusercontent.com/42843900/47097165-75c61d00-d24e-11e8-8860-d4413e4c3c40.png)
+https://user-images.githubusercontent.com/42843900/47097356-dfdec200-d24e-11e8-9da5-1f4ef21f83f1.png
